@@ -1,0 +1,8 @@
+{
+  "drop_id": "public-teaser-v1",
+  "pack_id": "cre-lease",
+  "count": 10,
+  "manifest": "public_10.jsonl",
+  "manifest_sha256": "1ae3d40563f051e8310a75683c9fb7ed8c44231504f53c69ea291660e244dfd3",
+  "watermarked": false
+}

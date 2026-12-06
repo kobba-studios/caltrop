@@ -1,0 +1,8 @@
+{
+  "drop_id": "public-teaser-v1",
+  "pack_id": "eu-vat",
+  "count": 25,
+  "manifest": "public_25.jsonl",
+  "manifest_sha256": "a05915ac9d996d2e4cf5536952b3677b8cb44467993e0fe80520832a39ec5328",
+  "watermarked": false
+}

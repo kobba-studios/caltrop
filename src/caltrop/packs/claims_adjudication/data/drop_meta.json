@@ -1,0 +1,8 @@
+{
+  "drop_id": "public-teaser-v1",
+  "pack_id": "claims-adjudication",
+  "count": 10,
+  "manifest": "public_10.jsonl",
+  "manifest_sha256": "ae12b9bec1fea8ef653866783182d55f2c0ecd96a579cce1fa08ccbff34cbec1",
+  "watermarked": false
+}

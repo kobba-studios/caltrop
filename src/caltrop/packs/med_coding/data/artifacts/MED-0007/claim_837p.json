@@ -1,0 +1,23 @@
+{
+  "claim_id": "CLM837P-2026-106565",
+  "service_date": "2026-09-16",
+  "billing_provider_npi": "1596936835",
+  "rendering_provider_npi": "1567684894",
+  "subscriber_id": "SUB-9513039",
+  "diagnoses": [
+    "I10"
+  ],
+  "service_lines": [
+    {
+      "line_number": 1,
+      "cpt_hcpcs": "99213",
+      "modifiers": [],
+      "pos_code": "11",
+      "units": 1,
+      "charge_amount": "135.00",
+      "diagnosis_pointers": [
+        1
+      ]
+    }
+  ]
+}

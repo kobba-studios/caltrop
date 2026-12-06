@@ -1,0 +1,8 @@
+{
+  "drop_id": "public-teaser-v1",
+  "pack_id": "customs-cbam",
+  "count": 10,
+  "manifest": "public_10.jsonl",
+  "manifest_sha256": "46c630984f4d455c42cc06e9eaf7d0dca454e95d803a979dd9a9aa0b6563be99",
+  "watermarked": false
+}

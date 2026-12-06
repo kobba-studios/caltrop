@@ -1,0 +1,8 @@
+{
+  "drop_id": "public-teaser-v1",
+  "pack_id": "med-coding",
+  "count": 10,
+  "manifest": "public_10.jsonl",
+  "manifest_sha256": "0ceea49135a89c3ecdbbca7255aa6a13aa1400285c841f304aefe968edaa158a",
+  "watermarked": false
+}
